@@ -18,7 +18,9 @@ involvement. It should look genuine, professional and understated.
 
 ## Credibility
 - Real company details and contact information only.
-- List only services and activities that exist today.
+- Describe the company as Ross positioned it on 14 December 2026: a lead generation and business
+  development company. Do not imply customers, results, case studies or a launched service that
+  does not exist. No service packages, prices or calls to action until Ross says so.
 - No invented testimonials, client logos, statistics or case studies.
 - Privacy wording must be accurate, not polished. It must match what Ninayra actually does
   with the data, including the retention periods actually kept.
