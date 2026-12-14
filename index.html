@@ -4,30 +4,73 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ninayra Ltd</title>
-  <meta name="description" content="Ninayra Ltd is a Glasgow company that runs websites for UK businesses.">
+  <meta name="description" content="Ninayra Ltd is a small company in Glasgow that makes online tools and reference material for UK businesses.">
+  <link rel="canonical" href="https://ninayra.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ninayra Ltd">
+  <meta property="og:title" content="Ninayra Ltd">
+  <meta property="og:description" content="Ninayra Ltd is a small company in Glasgow that makes online tools and reference material for UK businesses.">
+  <meta property="og:url" content="https://ninayra.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header><a href="/">Ninayra</a></header>
-  <main>
-    <h1>Ninayra Ltd</h1>
-    <p>Ninayra Ltd is a Glasgow company. We run the two websites below for UK businesses, and we are researching new services for small firms.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Ninayra Ltd, home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" fill="#1c1d1b"/><path d="M10 24V12.5M10 17a6 6 0 0 1 12 0v7" fill="none" stroke="#f5f2ec" stroke-width="3.4"/></svg><span>Ninayra</span></a>
+      <nav class="site-nav" aria-label="Main"><a href="/privacy/">Privacy notice</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <section class="intro row" aria-labelledby="intro-title">
+        <h1 id="intro-title">A small Glasgow company making online tools and reference material for UK businesses.</h1>
+      </section>
 
-    <h2>Our websites</h2>
-    <ul>
-      <li><a href="https://taxallowancechecker.co.uk/">Tax Allowance Checker</a>: whether you can claim an expense as a sole trader, limited company director or employee, based on HMRC guidance.</li>
-      <li><a href="https://businessinsurancechecker.co.uk/">Business Insurance Checker</a>: which business insurance is legally required, which is recommended for your sector and which contracts often demand, based on UK rules.</li>
-    </ul>
+      <section class="section row" aria-labelledby="about">
+        <div class="label"><h2 id="about">About</h2></div>
+        <div class="body">
+          <p>Ninayra Ltd builds and runs websites that help people in UK businesses answer practical questions about running a business. We are based in Glasgow.</p>
+        </div>
+      </section>
 
-    <h2>If we have emailed you</h2>
-    <p>We sometimes email businesses to ask how they handle a particular part of their work. It is research, and we are not selling anything. Our <a href="/privacy/">privacy notice</a> explains what we hold, where we got it and how to tell us not to write again.</p>
+      <section class="section row" aria-labelledby="research">
+        <div class="label"><h2 id="research">If we have emailed you</h2></div>
+        <div class="body">
+          <p>We sometimes email companies to ask how they handle part of their work today, as research for what we might build next. Those emails are not selling anything.</p>
+          <p>If you would rather we did not write again, reply and say so, and we will not. Our <a href="/privacy/">privacy notice</a> explains what we hold about you, where it came from and how long we keep it.</p>
+        </div>
+      </section>
 
-    <h2>Contact</h2>
-    <p>Email: <span class="placeholder">[contact email address — to be added when the mailbox exists]</span></p>
+      <section class="section row" aria-labelledby="contact">
+        <div class="label"><h2 id="contact">Contact</h2></div>
+        <div class="body">
+          <!-- OUTSTANDING: add the contact email address here once the new mailbox exists. Do not publish the site without it. -->
+          <p>By post:</p>
+          <address>Ninayra Ltd<br>Office 2/3<br>48 West George Street<br>Glasgow G2 1BP</address>
+        </div>
+      </section>
+
+      <section class="section row" aria-labelledby="company">
+        <div class="label"><h2 id="company">Company details</h2></div>
+        <div class="body">
+          <dl class="facts">
+            <dt>Registered name</dt><dd>Ninayra Ltd</dd>
+            <dt>Registered in</dt><dd>Scotland</dd>
+            <dt>Company number</dt><dd><a href="https://find-and-update.company-information.service.gov.uk/company/SC858454">SC858454</a></dd>
+            <dt>Registered office</dt><dd>Office 2/3, 48 West George Street, Glasgow <span class="nw">G2 1BP</span></dd>
+          </dl>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer>
-    <p>Ninayra Ltd, registered in Scotland, company number SC858454. Registered office: Office 2/3, 48 West George Street, Glasgow G2 1BP.</p>
-    <p><a href="/">Home</a> · <a href="/privacy/">Privacy notice</a></p>
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Ninayra Ltd. Registered in Scotland, company number SC858454.</p>
+      <p><a href="/privacy/">Privacy notice</a></p>
+    </div>
   </footer>
 </body>
 </html>
